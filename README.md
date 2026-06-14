@@ -4,16 +4,7 @@
 
 ###
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
-</div>
 
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=maurodesouza.maurodesouza&"  />
-</div>
 
 ###
 
@@ -43,21 +34,13 @@ A 15-year experienced ETL developer and Senior Support Executive
 
 ###
 
-<h3 align="left">🔥   My Stats :</h3>
 
-###
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=maurodesouza&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-<br><br><a href="http://www.github.com/vinodboraiah-iio"><img src="https://github-readme-stats.vercel.app/api?username=vinodboraiah-iio&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="vinodboraiah-iio's GitHub stats" /></a>
-</div>
-
-###
 ### Socials
 
 <p align="left"> <a href="https://www.github.com/vinodboraiah-iio" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
 ### Badges
-
+<h3 align="left">🔥   My Stats :</h3>
 <b>My GitHub Stats</b>
 <div align="center">
 <a href="http://www.github.com/vinodboraiah-iio"><img src="https://github-readme-stats.vercel.app/api?username=vinodboraiah-iio&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="vinodboraiah-iio's GitHub stats" /></a>
